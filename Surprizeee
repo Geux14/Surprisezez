@@ -1,0 +1,602 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Dawn! 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: #100d25;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+    radial-gradient(circle at 20% 20%, #694a9d 0%, transparent 35%),
+    radial-gradient(circle at 80% 70%, #a34f91 0%, transparent 35%),
+    linear-gradient(135deg, #100d25, #21163e, #101c3b);
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: .2; transform: scale(.7); }
+    to { opacity: 1; transform: scale(1.5); }
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgba(15, 10, 35, .55);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #ffffff20;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 700;
+    color: #f7b8ec;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 13px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.subtitle {
+    letter-spacing: 5px;
+    color: #f3b7e9;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 10vw, 95px);
+    background: linear-gradient(90deg, #fff, #f7aee8, #a8c5ff);
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    from { filter: drop-shadow(0 0 8px #d78ce8); }
+    to { filter: drop-shadow(0 0 25px #a8baff); }
+}
+
+.hero p {
+    max-width: 550px;
+    line-height: 1.9;
+    color: #ddd1f4;
+    margin: 20px auto;
+}
+
+.main-art {
+    width: min(85%, 420px);
+    height: 270px;
+    margin: 25px auto;
+    border-radius: 25px;
+    border: 2px solid #e9b6f5;
+    background:
+      linear-gradient(0deg, #17102a88, transparent),
+      url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85')
+      center/cover;
+    box-shadow: 0 0 35px #b46de8;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding: 20px;
+}
+
+.main-art span {
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-shadow: 0 2px 10px black;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 35px;
+    border-radius: 40px;
+    border: 1px solid #f5b9ee;
+    color: white;
+    background: linear-gradient(90deg, #a34f91, #6756a8);
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #e5a5f5;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #f7b8ed;
+    margin-bottom: 20px;
+}
+
+.description {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    color: #cfc3e8;
+    line-height: 1.9;
+}
+
+/* WISH CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 22px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: #ffffff0c;
+    border: 1px solid #dca7ed55;
+    border-radius: 20px;
+    padding: 30px 20px;
+    backdrop-filter: blur(10px);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #a75ca52b;
+    box-shadow: 0 0 25px #c78be933;
+}
+
+.card .emoji {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #f6b8ec;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #d4c8e9;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* LETTER */
+
+.letter {
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    background: linear-gradient(135deg, #ffffff12, #d28ce51c);
+    border: 1px solid #e8b8ef77;
+    border-radius: 25px;
+    box-shadow: 0 0 35px #a75ca533;
+}
+
+.letter p {
+    line-height: 2;
+    color: #eee2fa;
+    text-align: left;
+    margin: 15px 0;
+}
+
+/* CAKE */
+
+.cake {
+    font-size: 100px;
+    margin: 30px;
+    animation: bounce 2s infinite ease-in-out;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+/* FINAL */
+
+.final {
+    background: linear-gradient(135deg, #36204e88, #202a5688);
+}
+
+.final h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 6vw, 55px);
+    color: #ffc4f3;
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #bbaed1;
+    font-size: 12px;
+    border-top: 1px solid #ffffff20;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: floatUp 7s linear forwards;
+    z-index: 10;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 600px) {
+    nav {
+        padding: 18px;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 11px;
+    }
+
+    section {
+        padding: 65px 20px;
+    }
+
+    .letter {
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="stars" id="stars"></div>
+
+<nav>
+    <div class="logo">✦ DAWN'S SPECIAL DAY</div>
+    <div>
+        <a href="#wishes">Wishes</a>
+        <a href="#letter">Letter</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+    <div class="subtitle">✧ A SPECIAL DAY IN TEYVAT ✧</div>
+
+    <h1>Happy Birthday!</h1>
+
+    <h2 style="color:#f7b8ed; margin-top:10px;">
+        DAWN SIS 💗
+    </h2>
+
+    <p>
+        Today, the stars shine a little brighter,
+        the world feels a little more magical,
+        and someone very special deserves
+        all the happiness in the universe.
+    </p>
+
+    <div class="main-art">
+        <span>✧ MAY YOUR WISHES REACH THE STARS ✧</span>
+    </div>
+
+    <a href="#letter" class="button">
+        Open Your Birthday Surprise ✨
+    </a>
+
+</div>
+
+<!-- WISHES -->
+
+<section id="wishes">
+
+    <h2 class="section-title">
+        A Thousand Wishes For You 🌸
+    </h2>
+
+    <p class="description">
+        Just like an adventure through Teyvat,
+        I hope your next chapter is full of
+        wonderful discoveries and unforgettable moments.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🌷</div>
+            <h3>Happiness</h3>
+            <p>
+                May your days be filled with laughter,
+                beautiful memories and endless smiles.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">⭐</div>
+            <h3>Dreams</h3>
+            <p>
+                May every dream you have become
+                another beautiful achievement.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">💎</div>
+            <h3>Good Fortune</h3>
+            <p>
+                May life give you more blessings
+                than a lucky Genshin wishing session!
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🦋</div>
+            <h3>New Adventures</h3>
+            <p>
+                May this year bring exciting adventures,
+                amazing people and new opportunities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LETTER -->
+
+<section id="letter">
+
+    <h2 class="section-title">
+        A Little Birthday Letter 💌
+    </h2>
+
+    <div class="letter">
+
+        <p>Dear Dawn Sis, 💗</p>
+
+        <p>
+            HAPPY BIRTHDAYYYYY!! 🎂🎉
+        </p>
+
+        <p>
+            Even though we met online and don't get
+            to see each other in person, I'm really
+            glad that we became friends.
+        </p>
+
+        <p>
+            It's honestly amazing how someone you
+            meet through a screen can become such
+            a special person in your life.
+        </p>
+
+        <p>
+            I hope you never forget how amazing
+            and valuable you are. You deserve
+            happiness, success, love and all the
+            beautiful things life has to offer.
+        </p>
+
+        <p>
+            I hope we continue making funny memories,
+            having random conversations and being
+            chaotic together. 😂
+        </p>
+
+        <p>
+            Thank you for being my online sis.
+            Distance doesn't make a genuine friendship
+            any less meaningful.
+        </p>
+
+        <p>
+            May your new age be like getting a
+            five-star character on your first wish!
+            No losing the 50/50 this year. 😭💎
+        </p>
+
+        <p>
+            Stay amazing, keep smiling and never
+            stop being yourself.
+        </p>
+
+        <p style="color:#ffb7ed; font-weight:bold;">
+            Happy Birthday once again, Dawn Sis! 💗
+        </p>
+
+        <p>
+            From your online friend,
+            <br>
+            Your little birthday website creator ✨
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CAKE -->
+
+<section>
+
+    <h2 class="section-title">
+        Make A Birthday Wish! 🎂
+    </h2>
+
+    <div class="cake">🎂</div>
+
+    <p class="description">
+        Close your eyes, make a wish,
+        and let the stars carry it across the universe.
+    </p>
+
+    <button class="button" onclick="celebrate()">
+        Make A Wish! ✨
+    </button>
+
+    <p id="surprise" style="margin-top:25px; color:#ffc4f3;"></p>
+
+</section>
+
+<!-- ENDING -->
+
+<section class="final">
+
+    <h2>To More Adventures Together! 🌙</h2>
+
+    <p class="description">
+        Different places, one friendship.
+        Here's to more memories, more laughter,
+        and many more birthdays to celebrate.
+    </p>
+
+    <h1 style="font-size:35px; color:#ffc1ed;">
+        HAPPY BIRTHDAY DAWN! 💗
+    </h1>
+
+    <p style="margin-top:25px;">
+        ✧ Made with love, friendship and a little magic ✧
+    </p>
+
+</section>
+
+<footer>
+    Made especially for Dawn Sis 💗
+    <br><br>
+    ✦ Your friendship is a treasure ✦
+</footer>
+
+<script>
+
+// GENERATE STARS
+
+const starContainer = document.getElementById("stars");
+
+for(let i = 0; i < 100; i++) {
+
+    const star = document.createElement("div");
+
+    star.className = "star";
+
+    star.style.left = Math.random() * 100 + "%";
+    star.style.top = Math.random() * 100 + "%";
+
+    star.style.width = Math.random() * 3 + 1 + "px";
+    star.style.height = star.style.width;
+
+    star.style.animationDelay = Math.random() * 3 + "s";
+
+    starContainer.appendChild(star);
+}
+
+// FLOATING HEARTS
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML = ["💗","✨","🌸","💜","⭐"][
+        Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(createHeart, 650);
+
+// BIRTHDAY SURPRISE
+
+function celebrate() {
+
+    document.getElementById("surprise").innerHTML =
+    "🎉 HAPPY BIRTHDAY DAWN! MAY ALL YOUR WISHES COME TRUE! I LOVE YOUUU SO MUCHHHH 💗";
+
+    for(let i = 0; i < 35; i++) {
+        setTimeout(createHeart, i * 70);
+    }
+
+}
+
+</script>
+
+</body>
+</html>
